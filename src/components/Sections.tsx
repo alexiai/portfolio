@@ -11,7 +11,7 @@ export function OtherProjects() {
       <div className="wrap">
         <header className="sec-head">
           <h2 id="other-title">Other things I’ve built</h2>
-          <p>Beyond frontend: maps, geospatial data, machine learning and a SQL-backed desktop app.</p>
+          <p>Beyond frontend: maps, geospatial data, drift analysis and a SQL-backed desktop app.</p>
         </header>
         <ul className="other__grid">
           {otherProjects.map((p) => (

@@ -39,4 +39,16 @@ export const otherProjects: OtherProject[] = [
     github: "https://github.com/alexiai/Social-Network-App",
     demo: { label: "Screenshots", href: "https://drive.google.com/drive/folders/13RSEmcAQz8I2Pd1coBlVC9jO_iiHXDeL?dmr=1&ec=wgc-drive-hero-goto" },
   },
+  {
+    id: "temporal-drift-analyzer",
+    title: "Temporal Drift Analyzer",
+    tagline: "Explaining how electronic-health-record data changes over time",
+    description: [
+      "A research prototype for comparing two cohorts of electronic-health-record profiles and finding out whether their input distributions have changed.",
+      "I built the end-to-end analysis workflow: deterministic statistical tests, classifier two-sample tests, interactive feature and domain visualisations, controlled validation with injected shifts, and a reviewed report workflow with evidence exports. The app works with Synthea, deidentified MIMIC-IV Demo data and authorised custom CSV cohorts.",
+    ],
+    tech: ["Python", "Pandas", "SciPy", "scikit-learn", "Flask", "Gemini"],
+    github: "https://github.com/alexiai/TemporalDriftAnalyzer",
+    demo: { label: "Repository", href: "https://github.com/alexiai/TemporalDriftAnalyzer" },
+  },
 ]

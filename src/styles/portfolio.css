@@ -261,13 +261,13 @@ main:focus { outline: none; }
   font: 21px / 1.12 var(--hand);
   transform: rotate(-2deg);
 }
-.board-extras ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 2vw, 30px); margin-top: 13px; }
+.board-extras ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(8px, 1.5vw, 20px); margin-top: 11px; }
 .board-extra { display: flex; background: #f5dd8a; box-shadow: 3px 7px 10px #52301a58; transform: rotate(-2deg); }
 .board-extra:nth-child(2) { background: #f5cbd5; transform: rotate(2deg); }
 .board-extra:nth-child(3) { background: #d0dfbd; transform: rotate(-1deg); }
-.board-extra a { display: block; flex: 1; padding: 10px 11px; }
-.board-extra strong { display: block; font: 21px / 1.12 var(--hand); }
-.board-extra small { display: block; margin-top: 5px; font-size: 12px; line-height: 1.3; }
+.board-extra a { display: block; flex: 1; padding: 8px 9px; }
+.board-extra strong { display: block; font: 18px / 1.12 var(--hand); }
+.board-extra small { display: block; margin-top: 4px; font-size: 11px; line-height: 1.25; }
 .board-extra:hover, .board-extra:focus-within { transform: rotate(0) translateY(-3px); }
 
 @media (min-width: 761px) {
@@ -280,7 +280,7 @@ main:focus { outline: none; }
   .pin--bunny { left: 77%; top: 20%; --ar: 1.7; }
   .board-label--web { left: 23%; top: 3%; }
   .board-label--app { left: 77%; top: 7%; max-width: 20%; }
-  .board-extras { position: absolute; top: 66%; left: 9%; width: min(64%, 900px); }
+  .board-extras { position: absolute; top: 63%; left: 9%; width: min(68%, 920px); }
   .note--about { top: 68%; left: 78%; width: 17%; }
   .board-sticker--cat { width: min(7%, 90px); left: 69%; bottom: 20%; transform: rotate(-9deg); }
   .board-sticker--camera { width: min(9%, 120px); right: 4%; bottom: 7%; }
@@ -601,7 +601,7 @@ main:focus { outline: none; }
 .board-creative a:nth-child(5) { transform: translateY(5px) rotate(7deg); }
 .board-creative a:nth-child(5):is(:hover,:focus-visible) { transform: translateY(-5px) rotate(0) scale(1.12); }
 @media (min-width: 761px) {
-  .board-extras { top: 53%; width: min(29%, 405px); }
+  .board-extras { top: 49%; width: min(40%, 560px); }
   .board-personal .note--about { top: 49%; left: 50%; }
   .education-receipt { top: 56%; bottom: auto; left: 40%; }
   .board-sticker--sewing-stickers { left: 33.5%; bottom: 27%; }
