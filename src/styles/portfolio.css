@@ -341,7 +341,7 @@ main:focus { outline: none; }
 }
 /* Horizontal notes and the small prints share the lower half of the board. */
 .board-extras ul { grid-template-columns: minmax(0, 1fr); gap: 9px; margin-top: 9px; }
-.board-extra { width: 92%; }
+.board-extra { width: 86%; }
 .board-extra:nth-child(2) { margin-left: 8%; }
 .board-extra:nth-child(3) { margin-left: 3%; }
 .board-extra a { display: flex; flex-wrap: wrap; gap: 2px 9px; align-items: baseline; padding: 6px 10px; }
