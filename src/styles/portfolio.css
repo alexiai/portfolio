@@ -595,6 +595,7 @@ main:focus { outline: none; }
 .education-receipt__items { gap: 7px; padding-block: 6px; }
 .education-receipt__item { gap: 2px; }
 .board-extras ul { gap: 11px; }
+.board-extra { width: 86%; }
 .board-extra a { padding: 7px 10px; }
 .board-extra strong { font-size: clamp(19px, 1.55vw, 24px); }
 .board-personal .note--about { width: max-content !important; max-width: 100%; padding: 10px 24px 10px 11px; }
